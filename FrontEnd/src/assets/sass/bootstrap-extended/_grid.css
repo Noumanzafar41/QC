@@ -1,0 +1,52 @@
+#equal-width .bd-example .row [class^=col-],
+#equal-width .bd-example .row .col,
+#setting-one-column-width .bd-example .row [class^=col-],
+#setting-one-column-width .bd-example .row .col,
+#variable-width-content .bd-example .row [class^=col-],
+#variable-width-content .bd-example .row .col,
+#equal-width-multi-row .bd-example .row [class^=col-],
+#equal-width-multi-row .bd-example .row .col,
+#all-breakpoints .bd-example .row [class^=col-],
+#all-breakpoints .bd-example .row .col,
+#stacked-to-horizontal .bd-example .row [class^=col-],
+#stacked-to-horizontal .bd-example .row .col,
+#alignment .bd-example .row [class^=col-],
+#alignment .bd-example .row .col,
+#vertical-alignment .bd-example .row [class^=col-],
+#vertical-alignment .bd-example .row .col,
+#horizontal-alignment .bd-example .row [class^=col-],
+#horizontal-alignment .bd-example .row .col,
+#column-wrapping .bd-example .row [class^=col-],
+#column-wrapping .bd-example .row .col,
+#column-breaks .bd-example .row [class^=col-],
+#column-breaks .bd-example .row .col,
+#reordering .bd-example .row [class^=col-],
+#reordering .bd-example .row .col,
+#offsetting-columns .bd-example .row [class^=col-],
+#offsetting-columns .bd-example .row .col,
+#margin-utilities .bd-example .row [class^=col-],
+#margin-utilities .bd-example .row .col,
+#nesting .bd-example .row [class^=col-],
+#nesting .bd-example .row .col {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  background-color: rgba(86, 61, 124, 0.15);
+  border: 1px solid rgba(86, 61, 124, 0.2);
+}
+#equal-width .bd-example .row + .row,
+#setting-one-column-width .bd-example .row + .row,
+#variable-width-content .bd-example .row + .row,
+#equal-width-multi-row .bd-example .row + .row,
+#all-breakpoints .bd-example .row + .row,
+#stacked-to-horizontal .bd-example .row + .row,
+#alignment .bd-example .row + .row,
+#vertical-alignment .bd-example .row + .row,
+#horizontal-alignment .bd-example .row + .row,
+#column-wrapping .bd-example .row + .row,
+#column-breaks .bd-example .row + .row,
+#reordering .bd-example .row + .row,
+#offsetting-columns .bd-example .row + .row,
+#margin-utilities .bd-example .row + .row,
+#nesting .bd-example .row + .row {
+  margin-top: 1rem;
+}

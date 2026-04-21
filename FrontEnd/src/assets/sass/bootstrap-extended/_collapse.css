@@ -1,0 +1,41 @@
+@charset "UTF-8";
+.collapse-icon .card-header {
+  position: relative;
+}
+.collapse-icon a[data-toggle=collapse]:after {
+  position: absolute;
+  top: 40%;
+  right: 20px;
+  margin-top: -4px;
+  font-family: "feather";
+  content: "";
+  transition: all 300ms linear 0s;
+}
+.collapse-icon a[data-toggle=collapse]:before {
+  position: absolute;
+  top: 40%;
+  right: 20px;
+  margin-top: -4px;
+  font-family: "feather";
+  content: "";
+  transition: all 300ms linear 0s;
+}
+.collapse-icon.left a {
+  padding-left: 28px;
+}
+.collapse-icon.left a:before, .collapse-icon.left a:after {
+  left: 20px;
+  right: auto;
+}
+.collapse-icon a[aria-expanded=true]:before {
+  opacity: 0;
+}
+.collapse-icon a[aria-expanded=false]:after {
+  opacity: 0;
+}
+.collapse-icon.accordion-icon-rotate a[aria-expanded=true]:before {
+  transform: rotate(180deg);
+}
+.collapse-icon.accordion-icon-rotate a[aria-expanded=false]:after {
+  transform: rotate(-180deg);
+}

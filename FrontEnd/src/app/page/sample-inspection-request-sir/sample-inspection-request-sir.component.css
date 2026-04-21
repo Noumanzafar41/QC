@@ -1,0 +1,311 @@
+/* ================= BASE ================= */
+:host {
+  display: block;
+}
+
+.form-container {
+  --color-primary: #5b66d4;
+  --color-secondary: #6f7db8;
+  --color-success: #60c860;
+  --color-danger: #ff6855;
+  --color-warning: #ffa800;
+  --color-info: #17a2b8;
+  --color-light: #f8f9fb;
+  --color-border: #e2e8f0;
+  --color-text: #2d3748;
+  --color-text-light: #718096;
+  --color-accent: #e83e8c;
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 12px 16px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  position: relative;
+}
+
+.form-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="%23ffffff" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  pointer-events: none;
+}
+
+.sir-page {
+  background: transparent;
+  min-height: auto;
+  font-family: inherit;
+}
+
+.apex-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  border: 1px solid rgba(91, 102, 212, 0.12);
+  overflow: hidden;
+}
+
+.page-header {
+  margin-bottom: 1.5rem;
+  background: white;
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(91, 102, 212, 0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--gradient-primary);
+}
+
+.page-header .title {
+  margin: 0;
+  font-size: 1.85rem;
+  font-weight: 500;
+  color:#7367F0;;
+}
+
+/* ================= BODY ================= */
+.card-body {
+  padding: 12px 16px;   /* reduced */
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 10px 0;       /* reduced vertical spacing */
+  color: #333;
+}
+
+/* ================= GRID ================= */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;            /* reduced from 25px */
+}
+
+/* ================= FORM ================= */
+.form-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;             /* reduced from 12px */
+}
+
+/* tighter form groups */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4px;   /* new compact spacing */
+}
+
+.form-group label {
+  font-size: 11.5px;    /* slightly smaller */
+  font-weight: 500;
+  margin-bottom: 3px;   /* reduced */
+  color: #555;
+}
+
+/* inputs tighter */
+.form-control {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  background: white;
+  transition: var(--transition);
+}
+
+.form-control:focus {
+  border-color: rgba(91, 102, 212, 0.45);
+  box-shadow: 0 0 0 4px rgba(91, 102, 212, 0.1);
+  outline: none;
+}
+
+/* ================= TABLE ================= */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.sir-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;      /* reduced */
+}
+
+.sir-table th {
+  background: #f8f9fb;
+  text-align: left;
+  font-size: 12px;
+  padding: 8px;         /* reduced */
+  border: 1px solid #eee;
+}
+
+.sir-table td {
+  border: 1px solid #eee;
+  padding: 6px;         /* reduced */
+}
+
+.sir-table input {
+  width: 100%;
+  padding: 5px;         /* reduced */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 12.5px;
+}
+
+/* ================= FOOTER ================= */
+.card-footer {
+  padding: 12px 16px;   /* reduced */
+  border-top: 1px solid #eee;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  padding: 8px 14px;    /* reduced */
+  font-size: 13px;
+  border-radius: 5px;
+}
+
+.btn-primary {
+  background: #2f80ed;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #1f6fe0;
+}
+
+/* ================= SEARCH ICON ================= */
+.input-icon-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input-icon-wrapper .form-control {
+  padding-right: 35px; /* space for icon */
+}
+
+.icon-search {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+}
+
+.icon-search:hover {
+  color: #2f80ed;
+}
+
+/* ================= modal for igpo ================= */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-box {
+  background: #fff;
+  width: 400px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.modal-header {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-body {
+  padding: 15px;
+}
+
+.close {
+  cursor: pointer;
+}
+
+/* ================= ACTION CELL ================= */
+.action-cell {
+  text-align: right;
+  white-space: nowrap;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  align-items: center;
+}
+
+/* ================= BASE BUTTON STYLE ENHANCEMENT ================= */
+.btn {
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* ================= ADD BUTTON ================= */
+.add-btn {
+  background: #2f80ed;
+  color: #fff;
+  padding: 6px 12px;
+}
+
+.add-btn:hover {
+  background: #1f6fe0;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(47, 128, 237, 0.25);
+}
+
+/* ================= DELETE BUTTON ================= */
+.delete-btn {
+  background: #ff4d4f;
+  color: #fff;
+  padding: 6px 12px;
+}
+
+.delete-btn:hover {
+  background: #d9363e;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(255, 77, 79, 0.25);
+}
+
+/* ================= SMALL BUTTON SIZE ================= */
+.btn-sm {
+  font-size: 12px;
+  padding: 5px 10px;
+}

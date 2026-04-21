@@ -1,0 +1,23 @@
+.card-body {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .module-dropdowns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  
+  .module-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  
+  .module-icon {
+    font-size: 1rem;
+  }
+  

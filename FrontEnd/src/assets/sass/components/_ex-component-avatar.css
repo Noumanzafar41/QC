@@ -1,0 +1,117 @@
+.avatar {
+  white-space: nowrap;
+  background-color: #E0E0E0;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+  color: #616161;
+  display: inline-flex;
+  font-size: 0.75rem;
+  text-align: center;
+  vertical-align: middle;
+}
+.avatar img {
+  border-radius: 50%;
+}
+.avatar img + .avatar-content {
+  width: 0 !important;
+  height: 0 !important;
+}
+.avatar .avatar-content {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.avatar .avatar-content .avatar-icon {
+  font-size: 1.1rem;
+}
+.avatar .avatar-content .badge {
+  position: absolute;
+  top: -8px;
+  right: -9px;
+  font-size: 0.62rem;
+}
+.avatar[class*=bg-] {
+  color: #fff;
+}
+.avatar.avatar-xl {
+  font-size: 1.5rem;
+}
+.avatar.avatar-xl img {
+  width: 70px;
+  height: 70px;
+}
+.avatar.avatar-xl .avatar-content {
+  height: 70px;
+  width: 70px;
+}
+.avatar.avatar-xl .avatar-content .avatar-icon {
+  font-size: 3rem;
+}
+.avatar.avatar-lg {
+  font-size: 1.2rem;
+}
+.avatar.avatar-lg img {
+  width: 50px;
+  height: 50px;
+}
+.avatar.avatar-lg .avatar-content {
+  width: 50px;
+  height: 50px;
+}
+.avatar.avatar-lg .avatar-content .avatar-icon {
+  font-size: 2rem;
+}
+.avatar.avatar-md {
+  font-size: 1rem;
+}
+.avatar.avatar-md img {
+  width: 40px;
+  height: 40px;
+}
+.avatar.avatar-md .avatar-content {
+  width: 40px;
+  height: 40px;
+}
+.avatar.avatar-md .avatar-content .avatar-icon {
+  font-size: 1.5rem;
+}
+.avatar.avatar-sm .avatar-content {
+  width: 24px;
+  height: 24px;
+}
+.avatar.avatar-sm .avatar-content .avatar-icon {
+  font-size: 0.9rem;
+}
+.avatar.avatar-sm img {
+  width: 24px;
+  height: 24px;
+}
+.avatar [class*=avatar-status-] {
+  border-radius: 50%;
+  width: 11px;
+  height: 11px;
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  border: 1px solid #fff;
+}
+.avatar [class*=avatar-status-].avatar-status-lg {
+  width: 17px;
+  height: 17px;
+  border-width: 2px;
+}
+.avatar .avatar-status-online {
+  background-color: #40C057;
+}
+.avatar .avatar-status-busy {
+  background-color: #F55252;
+}
+.avatar .avatar-status-away {
+  background-color: #F77E17;
+}
+.avatar .avatar-status-offline {
+  background-color: #616D89;
+}

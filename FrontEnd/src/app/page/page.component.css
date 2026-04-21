@@ -1,0 +1,35 @@
+.card-body {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.module-dropdowns {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.module-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 230px;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.module-icon {
+  font-size: 1.05rem;
+}
+
+.dropdown-menu {
+  min-width: 260px;
+}
+
+.app-customizer {
+  z-index: 10000;
+}

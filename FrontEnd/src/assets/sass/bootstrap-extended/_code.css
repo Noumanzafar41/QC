@@ -1,0 +1,17 @@
+code {
+  padding: 0.1rem 0.4rem;
+  background-color: #eee;
+  border-radius: 0.2rem;
+}
+
+pre code {
+  padding: 0;
+  text-shadow: none !important;
+}
+pre code .token.operator,
+pre code .token.url {
+  background: transparent;
+}
+pre[class*=language-] {
+  border-radius: 0.35rem;
+}

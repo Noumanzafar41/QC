@@ -1,0 +1,202 @@
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 10px 0;
+}
+.timeline:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.timeline:before {
+  content: "";
+  display: table;
+}
+.timeline > li:nth-child(even) {
+  float: left;
+  clear: left;
+}
+.timeline > li:nth-child(odd) {
+  float: right;
+  clear: right;
+}
+.timeline .timeline-line {
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #E0E0E0;
+  transform: translate(-50%, 0);
+}
+.timeline .timeline-group {
+  display: block;
+  position: relative;
+  text-align: center;
+  float: none !important;
+  z-index: 1;
+}
+.timeline .timeline-item {
+  position: relative;
+  display: inline-block;
+  line-height: inherit;
+}
+.timeline .timeline-item .timeline-card .progress .progress-bar {
+  border-radius: 0;
+}
+.timeline .timeline-item > .timeline-badge {
+  position: absolute;
+  top: 12px;
+  z-index: 1;
+}
+.timeline .timeline-item > .timeline-badge > span {
+  cursor: pointer;
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  text-align: center;
+  transition: all ease 0.3s;
+}
+.timeline .timeline-item > .timeline-badge > span:active, .timeline .timeline-item > .timeline-badge > span:focus, .timeline .timeline-item > .timeline-badge > span:hover {
+  transform: scale(1.1);
+}
+.timeline .timeline-item > .timeline-badge > span i {
+  font-size: 1.4rem;
+  line-height: 40px;
+}
+
+.timeline-center .timeline-line {
+  left: 50%;
+}
+.timeline-center .timeline-item {
+  width: 50%;
+  padding: 0 50px 35px;
+}
+.timeline-center .timeline-item:nth-child(even) {
+  padding: 0px 35px 30px 0px;
+}
+.timeline-center .timeline-item:nth-child(even):after {
+  content: "";
+  position: absolute;
+  right: 14px;
+  top: 32px;
+  width: 1.4rem;
+  z-index: 0;
+  border: 1px dashed #E0E0E0;
+}
+.timeline-center .timeline-item:nth-child(even) > .timeline-badge {
+  right: -20px;
+}
+.timeline-center .timeline-item:nth-child(odd) {
+  padding: 0px 0px 30px 35px;
+}
+.timeline-center .timeline-item:nth-child(odd):after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 32px;
+  width: 1rem;
+  z-index: 0;
+  border: 1px dashed #e0e0e0;
+}
+.timeline-center .timeline-item:nth-child(odd) > .timeline-badge {
+  left: -20px;
+}
+.timeline-center .timeline-item.center-block {
+  width: 100%;
+  margin-top: 5px;
+  padding: 0 0 30px !important;
+}
+.timeline-center .timeline-item.center-block > .timeline-badge {
+  top: -28px;
+  right: auto !important;
+  width: 100%;
+  text-align: center;
+}
+.timeline-center .timeline-item.center-block:after {
+  display: none;
+}
+
+.timeline-right .timeline-line {
+  right: 12px;
+}
+.timeline-right .timeline-group {
+  text-align: right;
+}
+.timeline-right .timeline-item {
+  width: 100%;
+  padding: 0px 3.2rem 2.333333rem 0px;
+}
+.timeline-right .timeline-item:after {
+  content: "";
+  position: absolute;
+  right: 32px;
+  top: 32px;
+  width: 1rem;
+  z-index: 0;
+  border: 1px dashed #E0E0E0;
+}
+.timeline-right .timeline-item > .timeline-badge {
+  right: -8px;
+}
+.timeline-right .timeline-item.right-block:after {
+  right: 15px;
+  width: 2.2rem;
+}
+
+.timeline-left .timeline-line {
+  left: 12px;
+}
+.timeline-left .timeline-group {
+  text-align: left;
+}
+.timeline-left .timeline-item {
+  width: 100%;
+  padding: 0 0 2.333333rem 3.2rem;
+}
+.timeline-left .timeline-item:after {
+  content: "";
+  position: absolute;
+  left: 32px;
+  top: 32px;
+  width: 1rem;
+  z-index: 0;
+  border: 1px dashed #E0E0E0;
+}
+.timeline-left .timeline-item > .timeline-badge {
+  left: -8px;
+}
+.timeline-left .timeline-item.left-block:after {
+  left: 13px;
+  width: 2.3rem;
+}
+
+@media (max-width: 991px) {
+  .timeline-center .timeline-item {
+    display: block !important;
+    padding: 20px 0 20px !important;
+    width: 100% !important;
+    margin-top: 0 !important;
+    float: none !important;
+    clear: both !important;
+  }
+  .timeline-center .timeline-item:after, .timeline-center .timeline-item:before {
+    display: none;
+  }
+  .timeline-center .timeline-item > .timeline-badge {
+    top: -12px !important;
+    right: auto !important;
+    left: auto !important;
+    width: 100%;
+    text-align: center;
+  }
+  .timeline-center .timeline-item .bg-transparent {
+    background-color: #F7F7F8 !important;
+  }
+}
+@media (max-width: 575px) {
+  .timeline-wrapper {
+    padding: 0;
+  }
+}

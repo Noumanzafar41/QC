@@ -1,0 +1,241 @@
+<div class="form-container">
+  <div class="application-form">
+    <div class="sir-page apex-card">
+      <!-- ================= HEADER ================= -->
+      <div class="page-header">
+        <h2 class="title">Sample Inspection Request (SIR)</h2>
+      </div>
+
+      <!-- ================= HEADER INFO ================= -->
+      <div class="card-body">
+        <div class="grid-2">
+          <!-- LEFT -->
+          <div class="form-column">
+            <div class="form-group">
+              <label>IGP No.</label>
+
+              <div class="input-icon-wrapper">
+                <input
+                  type="text"
+                  class="form-control"
+                  formControlName="igpNo"
+                />
+
+                <i class="icon-search" (click)="openSearchModal('igpNo')">🔍</i>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>BP Code</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="bpCode"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>BP Name</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="bpName"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Receiving Date</label>
+              <input
+                type="date"
+                class="form-control"
+                formControlName="receivingDate"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Receiving Time</label>
+              <input
+                type="time"
+                class="form-control"
+                formControlName="receivingTime"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Document Date</label>
+              <input
+                type="date"
+                class="form-control"
+                formControlName="documentDate"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Revision Number</label>
+              <input type="text" class="form-control" formControlName="revNo" />
+            </div>
+
+            <div class="form-group">
+              <label>Revision Date</label>
+              <input
+                type="date"
+                class="form-control"
+                formControlName="revDate"
+              />
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+          <div class="form-column">
+            <div class="form-group">
+              <label>Document Number</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="documentNumber"
+                readonly
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Lot / Batch Number</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="lotBatchNo"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Manufacturing Date</label>
+              <input
+                type="date"
+                class="form-control"
+                formControlName="manufacturingDate"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Expiry Date</label>
+              <input
+                type="date"
+                class="form-control"
+                formControlName="expiryDate"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Seal Intact</label>
+              <select class="form-control" formControlName="sealIntact">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Pest Infection</label>
+              <select class="form-control" formControlName="pestInfection">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Request Number</label>
+              <div class="input-icon-wrapper">
+                <input
+                  type="text"
+                  class="form-control"
+                  formControlName="requestNumber"
+                />
+
+                <i
+                  class="icon-search"
+                  (click)="openSearchModal('requestNumber')"
+                  >🔍</i
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ITEM TABLE ================= -->
+      <div class="card-body">
+        <h3 class="section-title">Item Details</h3>
+
+        <div class="table-wrapper">
+          <table class="sir-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Item / Product</th>
+                <th>QTY</th>
+                <th>UOM</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr *ngFor="let row of rows; let i = index">
+                <td>{{ i + 1 }}</td>
+                <td><input class="form-control" /></td>
+                <td><input class="form-control" /></td>
+                <td><input class="form-control" /></td>
+                <td colspan="4" class="action-cell">
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm add-btn"
+                    (click)="addRow()"
+                  >
+                    + Add Row
+                  </button>
+
+                  <button
+                    type="button"
+                    class="btn btn-danger btn-sm delete-btn"
+                    (click)="deleteRow(i)"
+                  >
+                    🗑 Delete
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ================= FOOTER ================= -->
+      <div class="card-footer">
+        <div class="form-group">
+          <label>Submitted By</label>
+          <input
+            type="text"
+            class="form-control"
+            formControlName="submittedBy"
+          />
+        </div>
+
+        <button class="btn btn-primary">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= Modal for igpo ================= -->
+<div class="modal-backdrop" *ngIf="isSearchModalOpen">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3>Search</h3>
+      <span class="close" (click)="closeSearchModal()">✖</span>
+    </div>
+
+    <div class="modal-body">
+      <p>Active Field: {{ activeField }}</p>
+
+      <input type="text" class="form-control" placeholder="Search..." />
+    </div>
+  </div>
+</div>

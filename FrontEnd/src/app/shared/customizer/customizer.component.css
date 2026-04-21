@@ -1,0 +1,9 @@
+.customizer {
+  z-index: 1060;
+}
+
+.customizer .customizer-content {
+  background-color: #ffffff !important;
+  opacity: 1 !important;
+  box-shadow: -6px 0 18px rgba(0, 0, 0, 0.2);
+}
