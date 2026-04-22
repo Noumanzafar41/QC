@@ -1,0 +1,135 @@
+.apex-btn-primary {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.apex-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  background: #222;
+}
+
+/* -------------------- NEW PREMIUM BUTTONS (NO BORDER) -------------------- */
+
+
+
+/* Premium Primary */
+.apex-btn-primary {
+  background: linear-gradient(135deg, #000000 0%, #333333 100%);
+  color: #ffffff;
+}
+
+.apex-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #1a1a1a 0%, #4d4d4d 100%);
+}
+
+/* Premium Secondary */
+.apex-btn-secondary {
+  background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
+  color: #000000;
+  border: 1px solid #e0e0e0 !important;
+}
+
+.apex-btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Premium Icon Button (For Settings Icon) */
+.apex-icon-btn {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+}
+
+.apex-icon-btn:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+  transform: translateY(-1px);
+}
+
+/* Premium Outline */
+.apex-btn-outline {
+  background: transparent;
+  color: #000000;
+  box-shadow: 0 0 0 1px #e0e0e0;
+}
+
+.apex-btn-outline:hover {
+  background: #f9f9f9;
+  box-shadow: 0 0 0 1px #000000;
+}
+
+/* -------------------- TABLE RESIZE HEADER (Fixed) -------------------- */
+
+.resize-table thead th {
+  position: relative;
+}
+
+.resize-handle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  cursor: col-resize;
+  z-index: 2;
+}
+
+.resize-handle:hover {
+  background: rgba(0,0,0,0.3);
+}
+
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.settings-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.column-panel {
+  position: absolute;
+  top: 100%;   /* 👈 directly below button */
+  right: 0;    /* align to button right edge */
+
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+
+  min-width: 180px;
+  margin-top: 6px;
+}
+
+.column-panel label {
+  display: block;
+  margin-bottom: 5px;
+}

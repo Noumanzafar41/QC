@@ -9,91 +9,19 @@ export class CustomizerService {
 
   // sidebar BG colors for Light & Dark Layout
   light_dark_colors = [
-    {
-      code: "mint",
-      class: "gradient-mint",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "king-yna",
-      class: "gradient-king-yna",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "ibiza-sunset",
-      class: "gradient-ibiza-sunset",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "flickr",
-      class: "gradient-flickr",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "purple-bliss",
-      class: "gradient-purple-bliss",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "man-of-steel",
-      class: "gradient-man-of-steel",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "purple-love",
-      class: "gradient-purple-love",
-      active: false,
-      type: 'gradient'
-    },
-    {
-      code: "black",
-      class: "bg-black",
-      active: false,
-      type: 'solid'
-    },
-    {
-      code: "white",
-      class: "bg-grey",
-      active: false,
-      type: 'solid'
-    },
-    {
-      code: "primary",
-      class: "bg-primary",
-      active: false,
-      type: 'solid'
-    },
-    {
-      code: "success",
-      class: "bg-success",
-      active: false,
-      type: 'solid'
-    },
-    {
-      code: "warning",
-      class: "bg-warning",
-      active: false,
-      type: 'solid'
-    },
-    {
-      code: "info",
-      class: "bg-info",
-      active: false,
-      type: 'solid'
-    },
-    {
-      code: "danger",
-      class: "bg-danger",
-      active: false,
-      type: 'solid'
-    }
-  ];
+  {
+    code: "black",
+    class: "bg-black",
+    active: true,
+    type: "solid"
+  },
+  {
+    code: "white",
+    class: "bg-white",
+    active: false,
+    type: "solid"
+  }
+];
 
   // sidebar BG colors for Transparent Layout
   transparent_colors = [
@@ -183,20 +111,13 @@ export class CustomizerService {
   }
 
   getData() {
-    this.lightDarkLayoutGradientBGColors = this.getlightDarkLayoutGradientBGColors();
     this.lightDarkLayoutSolidBGColors = this.getlightDarkLayoutSolidBGColors();
     this.transparentLayoutBGColors = this.getTransparentLayoutBGColors();
     this.transparentLayoutBGColorsWithShades = this.GetTransparentLayoutBGColorsWithShades();
     this.lightDarkLayoutBGImages = this.getLightDarkLayoutBGImages();
   }
 
-  getlightDarkLayoutGradientBGColors() {
-    return this.light_dark_colors.filter(_ => _.type === 'gradient')
-      .map(color => {
-        color.active = (color.code === this.config.templateConf.layout.sidebar.backgroundColor);
-        return { ...color };
-      });
-  }
+  
 
   getlightDarkLayoutSolidBGColors() {
     return this.light_dark_colors.filter(_ => _.type === 'solid')
@@ -317,13 +238,13 @@ export class CustomizerService {
     if(layout.toLowerCase() === 'light') {
       conf.layout.variant = 'Light';
       conf.layout.sidebar.backgroundImageURL = this.light_dark_bg_images[0].src;
-      conf.layout.sidebar.backgroundColor = this.light_dark_colors[5].code;
+     conf.layout.sidebar.backgroundColor = "black";
       conf.layout.sidebar.backgroundImage = isBgImageDisplay;
     }
     else if(layout.toLowerCase() === 'dark') {
       conf.layout.variant = 'Dark';
       conf.layout.sidebar.backgroundImageURL = this.light_dark_bg_images[2].src;
-      conf.layout.sidebar.backgroundColor = this.light_dark_colors[7].code;
+      conf.layout.sidebar.backgroundColor = "black";
       conf.layout.sidebar.backgroundImage = isBgImageDisplay;
     }
     else if(layout.toLowerCase() === 'transparent') {

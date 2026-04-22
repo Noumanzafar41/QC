@@ -1,5 +1,6 @@
+
 <div class="form-container">
-  <div class="application-form">
+  <form [formGroup]="sirForm" class="application-form" (ngSubmit)="submit()">
     <div class="sir-page apex-card">
       <!-- ================= HEADER ================= -->
       <div class="page-header">
@@ -221,7 +222,7 @@
         <button class="btn btn-primary">Submit</button>
       </div>
     </div>
-  </div>
+  </form>
 </div>
 
 <!-- ================= Modal for igpo ================= -->

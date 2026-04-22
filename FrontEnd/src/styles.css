@@ -61,3 +61,37 @@ x-chartist.height-250 {
   display: block;
   height: 250px !important;
 }
+
+.resize-table {
+  table-layout: fixed;
+  width: auto;
+  min-width: 100%;
+}
+
+/* Prevent overflow issues */
+th, td {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Make header resizable */
+th {
+  position: relative;
+  user-select: none;
+}
+
+/* Resize handle */
+.resize-handle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 6px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 10;
+}
+
+.resize-handle:hover {
+  background: #6366f1;
+}

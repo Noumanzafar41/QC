@@ -3,7 +3,16 @@
 }
 
 .customizer .customizer-content {
-  background-color: #ffffff !important;
+  background-color: #e8e3e3 !important;
   opacity: 1 !important;
   box-shadow: -6px 0 18px rgba(0, 0, 0, 0.2);
+}
+
+.color-box {
+  width: 30px;
+  height: 30px;
+  border: 10px solid black;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-block;
 }

@@ -4,6 +4,7 @@ import { PageComponent } from './page.component';
 import { SampleInspectionRequestSirComponent } from './sample-inspection-request-sir/sample-inspection-request-sir.component';
 import { IncommingInspectionFormComponent } from './incomming-inspection-form/incomming-inspection-form.component';
 import { PreformOnlineInspectionFormComponent } from './preform-online-inspection-form/preform-online-inspection-form.component';
+import { SirlistComponent } from './sirlist/sirlist.component';
 
 const routes: Routes = [
   {
@@ -15,13 +16,20 @@ const routes: Routes = [
   },
   
   {
-    path: 'sample-inspection-request-sir',
-    component: SampleInspectionRequestSirComponent,
+    path: 'sirlist',
+    component: SirlistComponent,
     data: {
-      title: 'Sample Inspection Request'
+      title: 'List of SIR'
     }
   },
 
+  {
+    path: 'sample-inspection-request-sir',
+    component: SampleInspectionRequestSirComponent,
+    data: {
+      title: 'Sample Inspection Request SIR'
+    }
+  },
   {
     path: 'incomming-inspection-form',
     component: IncommingInspectionFormComponent,

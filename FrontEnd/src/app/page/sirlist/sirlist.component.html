@@ -1,0 +1,65 @@
+<div class="card">
+    <div class="card-header">
+        <h3>SIR List</h3>
+        <div class="settings-wrapper">
+
+  <button class="apex-icon-btn" (click)="toggleColumnPanel()">
+    ⚙
+  </button>
+
+  <div class="column-panel" *ngIf="showColumnPanel">
+    <label *ngFor="let col of columns">
+      <input type="checkbox" [(ngModel)]="col.visible" />
+      {{ col.label }}
+    </label>
+  </div>
+
+</div>
+        <button class="apex-btn apex-btn-primary" (click)="createNewSIR()">
+            Create New SIR
+        </button>
+    </div>
+
+    <div class="card-body table-responsive">
+
+        <table class="table table-hover table-bordered resize-table">
+
+            <thead class="thead-dark">
+                <tr>
+                    <th appColumnResize *ngFor="let col of columns" [hidden]="!col.visible">
+                        {{ col.label }}
+                    </th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr appColumnResize *ngFor="let row of sirList">
+
+                    <td *ngIf="columns[0].visible">{{ row.sirNo }}</td>
+                    <td *ngIf="columns[1].visible">{{ row.igpNo }}</td>
+                    <td *ngIf="columns[2].visible">{{ row.bpCode }}</td>
+                    <td *ngIf="columns[3].visible">{{ row.bpName }}</td>
+
+                    <td appColumResize *ngIf="columns[4].visible">
+                        <span class="badge" [ngClass]="{
+        'bg-primary': row.status === 'Submitted',
+        'bg-success': row.status === 'Approved',
+        'bg-danger': row.status === 'Rejected'
+      }">
+                            {{ row.status }}
+                        </span>
+                    </td>
+
+                    <td *ngIf="columns[5].visible">
+                        <button class="btn btn-sm btn-dark" (click)="print(row)">
+                            Print
+                        </button>
+                    </td>
+
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+</div>

@@ -23,8 +23,8 @@ export const HROUTES: RouteInfo[] = [
       isExternalLink: false,
       submenu: [
         {
-          path: '/page/sample-inspection-request-sir',
-          title: 'Sample Inspection Request',
+          path: '/page/sirlist',
+          title: 'Sample Inspection Request List',
           icon: 'ft-file',
           class: '',
           badge: '',
